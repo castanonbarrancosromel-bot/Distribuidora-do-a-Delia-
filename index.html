@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Distribuidora Doña Delia - La mejor distribuidora de bebidas alcohólicas en Sucre, Bolivia. Cervezas, vinos, whisky, singani y más. Delivery a domicilio.">
+    <meta name="keywords"
+        content="distribuidora, bebidas, cerveza, vino, whisky, singani, Sucre, Bolivia, delivery, Doña Delia">
+    <title>Distribuidora Doña Delia | Bebidas Premium en Sucre</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Age Verification Gate -->
+    <div class="age-gate" id="ageGate">
+        <div class="age-gate-content">
+            <img src="img/logo.png" alt="Doña Delia Logo" onerror="this.src='img/logo.svg'">
+            <h2>¿Eres mayor de 18 años?</h2>
+            <p>Este sitio web contiene información sobre bebidas alcohólicas. Debes ser mayor de edad para ingresar.</p>
+            <div class="age-gate-buttons">
+                <button class="age-btn-yes" id="ageYes" onclick="enterSite()">Sí, soy mayor de 18</button>
+                <button class="age-btn-no" onclick="window.location.href='https://www.google.com'">No, soy
+                    menor</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles-bg" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="img/logo.png" alt="Doña Delia" class="nav-logo-img" onerror="this.src='img/logo.svg'">
+                <div class="nav-logo-text">Doña <span>Delia</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="https://wa.me/59165259865" target="_blank" class="nav-cta"><i class="fab fa-whatsapp"></i>
+                        Pedir Ahora</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Promo Banner -->
+    <div class="promo-banner" style="margin-top: 70px; display: none;" id="promoBanner">
+        <div class="promo-text">
+            🍺 ¡OFERTAS ESPECIALES DE LA SEMANA! — Delivery GRATIS en toda la ciudad de Sucre — Llámanos al +591
+            65259865 — 🎉 ¡Paquetes para eventos y fiestas! 🎉
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="img/logo.png" alt="Distribuidora Doña Delia" class="hero-logo"
+                    onerror="this.src='img/logo.svg'">
+            </div>
+            <div class="hero-badge">🍺 Sucre, Bolivia</div>
+            <h1>
+                Distribuidora<br>
+                <span class="text-gold">Doña Delia</span>
+            </h1>
+            <p class="hero-subtitle">
+                Tu distribuidora de confianza en la ciudad de Sucre. Las mejores bebidas alcohólicas con delivery a
+                domicilio. Cervezas, vinos, whisky, singani y mucho más.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/59165259865?text=Hola%20Doña%20Delia%2C%20quiero%20hacer%20un%20pedido"
+                    target="_blank" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                </a>
+                <a href="#productos" class="btn btn-outline">
+                    <i class="fas fa-wine-bottle"></i> Ver Productos
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="nosotros">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="about-image-accent"></div>
+                    <img src="img/cervezas_variadas.png" alt="Nuestros Productos" class="about-image">
+                    <div class="about-image-accent-2"></div>
+                </div>
+                <div class="about-text reveal-right">
+                    <div class="section-badge">Nuestra Historia</div>
+                    <h3>Más de una década sirviendo a Sucre</h3>
+                    <p>
+                        En <strong>Distribuidora Doña Delia</strong>, somos una empresa familiar dedicada a la
+                        distribución de las mejores bebidas alcohólicas en la hermosa ciudad de Sucre, capital
+                        constitucional de Bolivia.
+                    </p>
+                    <p>
+                        Nos especializamos en ofrecer una amplia variedad de cervezas nacionales e importadas, vinos
+                        selectos, whisky premium, singani boliviano y una extensa gama de licores para satisfacer todos
+                        los gustos y ocasiones.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🚚</div>
+                            <div class="about-feature-text">Delivery a domicilio</div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">💰</div>
+                            <div class="about-feature-text">Mejores precios</div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🍺</div>
+                            <div class="about-feature-text">Gran variedad</div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🎉</div>
+                            <div class="about-feature-text">Paquetes para eventos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats">
+        <div class="section-container">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label">Años de Experiencia</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Clientes Satisfechos</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Productos Disponibles</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Pedidos Entregados</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section products" id="productos">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-badge">Catálogo</div>
+                <h2 class="section-title">Nuestros <span class="gold">Productos</span></h2>
+                <p class="section-subtitle">Descubre nuestra selección premium de bebidas alcohólicas. Calidad
+                    garantizada y los mejores precios de Sucre.</p>
+            </div>
+
+            <!-- Filter tabs -->
+            <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap;"
+                class="reveal">
+                <button class="product-filter-btn active" onclick="filterProducts('todos')"
+                    style="padding: 10px 24px; border-radius: 25px; border: 1px solid rgba(212,160,60,0.3); background: linear-gradient(135deg, var(--red-primary), var(--red-dark)); color: white; font-family: var(--font-body); font-weight: 600; cursor: pointer; transition: all 0.3s;">Todos</button>
+                <button class="product-filter-btn" onclick="filterProducts('cerveza')"
+                    style="padding: 10px 24px; border-radius: 25px; border: 1px solid rgba(255,255,255,0.1); background: var(--black-card); color: var(--gray-light); font-family: var(--font-body); font-weight: 500; cursor: pointer; transition: all 0.3s;">🍺
+                    Cervezas</button>
+                <button class="product-filter-btn" onclick="filterProducts('whisky')"
+                    style="padding: 10px 24px; border-radius: 25px; border: 1px solid rgba(255,255,255,0.1); background: var(--black-card); color: var(--gray-light); font-family: var(--font-body); font-weight: 500; cursor: pointer; transition: all 0.3s;">🥃
+                    Whisky</button>
+                <button class="product-filter-btn" onclick="filterProducts('vino')"
+                    style="padding: 10px 24px; border-radius: 25px; border: 1px solid rgba(255,255,255,0.1); background: var(--black-card); color: var(--gray-light); font-family: var(--font-body); font-weight: 500; cursor: pointer; transition: all 0.3s;">🍷
+                    Vinos</button>
+                <button class="product-filter-btn" onclick="filterProducts('singani')"
+                    style="padding: 10px 24px; border-radius: 25px; border: 1px solid rgba(255,255,255,0.1); background: var(--black-card); color: var(--gray-light); font-family: var(--font-body); font-weight: 500; cursor: pointer; transition: all 0.3s;">🍸
+                    Singani</button>
+                <button class="product-filter-btn" onclick="filterProducts('ron')"
+                    style="padding: 10px 24px; border-radius: 25px; border: 1px solid rgba(255,255,255,0.1); background: var(--black-card); color: var(--gray-light); font-family: var(--font-body); font-weight: 500; cursor: pointer; transition: all 0.3s;">🥃
+                    Ron</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Product Card 1 - Paceña -->
+                <div class="product-card reveal" data-category="cerveza">
+                    <div class="product-card-badge popular">⭐ Popular</div>
+                    <div class="product-image-wrapper">
+                        <img src="img/cerveza_pacena.png" alt="Cerveza Paceña">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cerveza Nacional</div>
+                        <h3 class="product-name">Cerveza Paceña</h3>
+                        <p class="product-description">La cerveza boliviana por excelencia. Refrescante sabor que nos
+                            identifica como nación. Disponible en botella y lata.</p>
+                        <div class="product-price">Bs. 12 <small>/ unidad</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary" onclick="orderProduct('Cerveza Paceña')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Cerveza Paceña', 'La cerveza boliviana más querida. Disponible en botellas de 620ml y latas de 354ml. Ideal para reuniones y celebraciones.', 'Bs. 12')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 - Huari -->
+                <div class="product-card reveal" data-category="cerveza">
+                    <div class="product-card-badge">Nuevo</div>
+                    <div class="product-image-wrapper">
+                        <img src="img/cerveza_pacena.png" alt="Cerveza Huari">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cerveza Premium</div>
+                        <h3 class="product-name">Cerveza Huari</h3>
+                        <p class="product-description">Cerveza premium boliviana con carácter único. Elaborada con los
+                            mejores ingredientes del altiplano.</p>
+                        <div class="product-price">Bs. 14 <small>/ unidad</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary" onclick="orderProduct('Cerveza Huari')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Cerveza Huari', 'Cerveza premium boliviana de sabor intenso. Disponible en botellas de 620ml. Una experiencia cervecera diferente.', 'Bs. 14')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 - Whisky -->
+                <div class="product-card reveal" data-category="whisky">
+                    <div class="product-card-badge popular">⭐ Premium</div>
+                    <div class="product-image-wrapper">
+                        <img src="img/whisky.png" alt="Whisky Red Label">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Whisky Importado</div>
+                        <h3 class="product-name">Johnnie Walker Red Label</h3>
+                        <p class="product-description">El whisky escocés más vendido del mundo. Sabor audaz y especiado,
+                            perfecto para mezclar o disfrutar solo.</p>
+                        <div class="product-price">Bs. 180 <small>/ botella</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary"
+                                onclick="orderProduct('Johnnie Walker Red Label')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Johnnie Walker Red Label', 'Whisky escocés blended de 750ml. Notas de canela y pimienta. El favorito para celebraciones especiales.', 'Bs. 180')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 - Singani -->
+                <div class="product-card reveal" data-category="singani">
+                    <div class="product-card-badge">Nacional</div>
+                    <div class="product-image-wrapper">
+                        <img src="img/singani.png" alt="Singani">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Singani Boliviano</div>
+                        <h3 class="product-name">Singani Casa Real</h3>
+                        <p class="product-description">El destilado insignia de Bolivia, elaborado con uva moscatel de
+                            Alejandría cultivada en los valles de Tarija.</p>
+                        <div class="product-price">Bs. 65 <small>/ botella</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary" onclick="orderProduct('Singani Casa Real')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Singani Casa Real', 'Singani premium boliviano de 750ml. Destilado de uva moscatel. Perfecto para chuflay y cocteles.', 'Bs. 65')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 - Cervezas Pack -->
+                <div class="product-card reveal" data-category="cerveza">
+                    <div class="product-card-badge popular">🔥 Oferta</div>
+                    <div class="product-image-wrapper">
+                        <img src="img/cervezas_variadas.png" alt="Pack de Cervezas">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Pack Especial</div>
+                        <h3 class="product-name">Pack Fiesta 12 Cervezas</h3>
+                        <p class="product-description">Pack de 12 cervezas variadas nacionales. Incluye Paceña, Huari y
+                            más. ¡Ideal para tu próxima reunión!</p>
+                        <div class="product-price">Bs. 120 <small>/ pack</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary"
+                                onclick="orderProduct('Pack Fiesta 12 Cervezas')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Pack Fiesta 12 Cervezas', '12 cervezas variadas ideales para fiestas y reuniones. Ahorra con nuestros packs especiales. Delivery incluido.', 'Bs. 120')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 - Vino -->
+                <div class="product-card reveal" data-category="vino">
+                    <div class="product-image-wrapper">
+                        <img src="img/whisky.png" alt="Vino Tinto Premium"
+                            style="filter: hue-rotate(280deg) brightness(0.8);">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Vinos Selectos</div>
+                        <h3 class="product-name">Vino Tinto Reserva</h3>
+                        <p class="product-description">Vino tinto de alta calidad con notas frutales intensas. Perfecto
+                            para acompañar carnes y quesos.</p>
+                        <div class="product-price">Bs. 85 <small>/ botella</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary"
+                                onclick="orderProduct('Vino Tinto Reserva')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Vino Tinto Reserva', 'Vino tinto reserva de 750ml. Aromas a frutas rojas maduras. Ideal para cenas especiales y momentos románticos.', 'Bs. 85')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 7 - Ron -->
+                <div class="product-card reveal" data-category="ron">
+                    <div class="product-image-wrapper">
+                        <img src="img/whisky.png" alt="Ron Premium" style="filter: saturate(1.3) brightness(0.9);">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Ron Premium</div>
+                        <h3 class="product-name">Ron Añejo Reserva</h3>
+                        <p class="product-description">Ron añejo de sabor suave y complejo, con notas de vainilla y
+                            caramelo. Perfecto para disfrutar solo o en cócteles.</p>
+                        <div class="product-price">Bs. 95 <small>/ botella</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary" onclick="orderProduct('Ron Añejo Reserva')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Ron Añejo Reserva', 'Ron añejo premium de 750ml. Envejecido en barricas de roble. Notas suaves de vainilla y caramelo.', 'Bs. 95')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 8 - Singani 2 -->
+                <div class="product-card reveal" data-category="singani">
+                    <div class="product-image-wrapper">
+                        <img src="img/singani.png" alt="Singani San Pedro"
+                            style="filter: brightness(1.1) contrast(1.05);">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Singani Boliviano</div>
+                        <h3 class="product-name">Singani San Pedro de Oro</h3>
+                        <p class="product-description">Singani popular boliviano, favorito para el tradicional chuflay.
+                            Calidad y tradición en cada gota.</p>
+                        <div class="product-price">Bs. 35 <small>/ botella</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary"
+                                onclick="orderProduct('Singani San Pedro de Oro')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Singani San Pedro de Oro', 'Singani boliviano popular de 750ml. Ideal para preparar chuflay y otros cócteles nacionales.', 'Bs. 35')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 9 - Cerveza Importada -->
+                <div class="product-card reveal" data-category="cerveza">
+                    <div class="product-card-badge">Importada</div>
+                    <div class="product-image-wrapper">
+                        <img src="img/cerveza_pacena.png" alt="Cerveza Corona"
+                            style="filter: brightness(1.1) saturate(1.2);">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cerveza Importada</div>
+                        <h3 class="product-name">Cerveza Corona Extra</h3>
+                        <p class="product-description">La cerveza mexicana más famosa del mundo. Ligera y refrescante,
+                            perfecta con un toque de limón.</p>
+                        <div class="product-price">Bs. 18 <small>/ unidad</small></div>
+                        <div class="product-action">
+                            <button class="product-btn product-btn-primary" onclick="orderProduct('Corona Extra')">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                            <button class="product-btn product-btn-secondary"
+                                onclick="showDetails('Corona Extra', 'Cerveza premium mexicana de 355ml. Sabor ligero y refrescante. Con rodaja de limón es una experiencia única.', 'Bs. 18')">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;" class="reveal">
+                <a href="https://wa.me/59165259865?text=Hola%20Doña%20Delia%2C%20quisiera%20ver%20el%20catálogo%20completo"
+                    target="_blank" class="btn btn-primary" style="font-size: 1.1rem;">
+                    <i class="fab fa-whatsapp"></i> Ver Catálogo Completo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="galeria">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-badge">Galería</div>
+                <h2 class="section-title">Nuestro <span class="gold">Mundo</span></h2>
+                <p class="section-subtitle">Momentos, productos y la esencia de nuestra distribuidora en la ciudad
+                    blanca de Sucre.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="img/cerveza_pacena.png" alt="Cervezas en Doña Delia">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">🍺 Cervezas Premium</div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="img/whisky.png" alt="Whisky Premium">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">🥃 Whisky Selecto</div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="img/cervezas_variadas.png" alt="Variedad de Bebidas">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">🎉 Variedad para Fiestas</div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="img/singani.png" alt="Singani Boliviano">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">🍸 Singani Boliviano</div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="img/hero_bg.png" alt="Nuestra Distribuidora">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">📸 Nuestra Distribuidora</div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="img/cerveza_pacena.png" alt="Delivery a Domicilio"
+                        style="filter: brightness(0.8) saturate(1.2);">
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">🚚 Delivery a Domicilio</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location" id="ubicacion">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-badge">Encuéntranos</div>
+                <h2 class="section-title">Nuestra <span class="gold">Ubicación</span></h2>
+                <p class="section-subtitle">Visítanos en nuestra distribuidora en la hermosa ciudad de Sucre, la capital
+                    constitucional de Bolivia.</p>
+            </div>
+
+            <div class="location-grid">
+                <div class="map-container reveal-left">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60568.56789!2d-65.285!3d-19.0453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93fbe0089e8b4939%3A0x8fbd1f0b5c5d7d6f!2sSucre%2C%20Bolivia!5e0!3m2!1ses!2sbo!4v1700000000000!5m2!1ses!2sbo"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="location-info reveal-right">
+                    <div class="location-card">
+                        <div class="location-icon">📍</div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Ciudad de Sucre, Chuquisaca, Bolivia</p>
+                            <a href="https://maps.google.com/?q=Sucre,Bolivia" target="_blank">Ver en Google Maps →</a>
+                        </div>
+                    </div>
+                    <div class="location-card">
+                        <div class="location-icon">📞</div>
+                        <div>
+                            <h4>Teléfono / WhatsApp</h4>
+                            <p><a href="tel:+59165259865">+591 65259865</a></p>
+                            <a href="https://wa.me/59165259865" target="_blank">Enviar mensaje por WhatsApp →</a>
+                        </div>
+                    </div>
+                    <div class="location-card">
+                        <div class="location-icon">🕐</div>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <p>Lunes a Sábado: 8:00 AM - 10:00 PM</p>
+                            <p>Domingos: 9:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="location-card">
+                        <div class="location-icon">🚚</div>
+                        <div>
+                            <h4>Delivery</h4>
+                            <p>Entrega a domicilio en toda la ciudad de Sucre</p>
+                            <p style="color: var(--gold-light); font-weight: 600;">¡Delivery GRATIS en pedidos mayores!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contacto">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-badge">Contáctanos</div>
+                <h2 class="section-title">¿Listo para <span class="gold">Pedir?</span></h2>
+                <p class="section-subtitle">Escríbenos por WhatsApp o llámanos para hacer tu pedido. ¡Atendemos con la
+                    rapidez que te mereces!</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info reveal-left">
+                    <h3>Hablemos, <span class="gold">te atendemos ahora</span></h3>
+                    <p>En Distribuidora Doña Delia estamos listos para atenderte. Haz tu pedido por WhatsApp o llámanos
+                        directamente. También atendemos pedidos especiales para eventos, fiestas y celebraciones.</p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/59165259865?text=Hola%20Doña%20Delia%2C%20quiero%20hacer%20un%20pedido"
+                            target="_blank" class="contact-method">
+                            <div class="contact-method-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>WhatsApp</h4>
+                                <p>+591 65259865 • Respuesta inmediata</p>
+                            </div>
+                        </a>
+                        <a href="tel:+59165259865" class="contact-method">
+                            <div class="contact-method-icon phone">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>Llamar Ahora</h4>
+                                <p>+591 65259865</p>
+                            </div>
+                        </a>
+                        <a href="https://maps.google.com/?q=Sucre,Bolivia" target="_blank" class="contact-method">
+                            <div class="contact-method-icon location">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>Visítanos</h4>
+                                <p>Sucre, Chuquisaca, Bolivia</p>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-method-icon hours">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>Horario</h4>
+                                <p>Lun-Sáb: 8AM-10PM | Dom: 9AM-8PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card reveal-right">
+                    <h3>📩 Envíanos un Mensaje</h3>
+                    <form id="contactForm" onsubmit="submitForm(event)">
+                        <div class="form-group">
+                            <label for="nombre">Tu Nombre</label>
+                            <input type="text" id="nombre" placeholder="¿Cómo te llamas?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" placeholder="+591 ..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="producto">¿Qué producto te interesa?</label>
+                            <select id="producto">
+                                <option value="">Selecciona un producto</option>
+                                <option value="Cerveza Paceña">Cerveza Paceña</option>
+                                <option value="Cerveza Huari">Cerveza Huari</option>
+                                <option value="Whisky">Whisky</option>
+                                <option value="Singani">Singani</option>
+                                <option value="Vinos">Vinos</option>
+                                <option value="Ron">Ron</option>
+                                <option value="Pack Fiesta">Pack para Fiesta</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" placeholder="Cuéntanos qué necesitas..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo" style="margin-bottom: 5px;">
+                        <img src="img/logo.png" alt="Doña Delia" class="nav-logo-img" onerror="this.src='img/logo.svg'">
+                        <div class="nav-logo-text" style="font-size: 1.5rem;">Doña <span>Delia</span></div>
+                    </div>
+                    <p>Tu distribuidora de confianza en Sucre, Bolivia. Las mejores bebidas alcohólicas con delivery a
+                        domicilio.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/59165259865" target="_blank" title="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#ubicacion">Ubicación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="#productos">Cervezas</a></li>
+                        <li><a href="#productos">Whisky</a></li>
+                        <li><a href="#productos">Singani</a></li>
+                        <li><a href="#productos">Vinos</a></li>
+                        <li><a href="#productos">Ron</a></li>
+                        <li><a href="#productos">Packs Fiesta</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="https://wa.me/59165259865" target="_blank"><i class="fab fa-whatsapp"></i> +591
+                                65259865</a></li>
+                        <li><a href="tel:+59165259865"><i class="fas fa-phone"></i> Llamar</a></li>
+                        <li><a href="https://maps.google.com/?q=Sucre,Bolivia" target="_blank"><i
+                                    class="fas fa-map-marker-alt"></i> Sucre, Bolivia</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Distribuidora <span class="gold">Doña Delia</span>. Todos los derechos reservados. Sucre,
+                    Bolivia.</p>
+                <p style="margin-top: 8px; font-size: 0.75rem;">El consumo excesivo de alcohol es perjudicial para la
+                    salud. Prohibida la venta a menores de 18 años.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/59165259865?text=Hola%20Doña%20Delia%2C%20quiero%20hacer%20un%20pedido" target="_blank"
+        class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+        <div class="whatsapp-float-tooltip">¡Haz tu pedido ahora!</div>
+    </a>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        <img src="" alt="Imagen ampliada" id="lightboxImg">
+    </div>
+
+    <!-- Product Details Modal -->
+    <div id="productModal"
+        style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(10,10,10,0.95);z-index:9998;display:none;align-items:center;justify-content:center;backdrop-filter:blur(10px);">
+        <div
+            style="background:var(--black-card);border-radius:24px;padding:40px;max-width:500px;width:90%;border:1px solid var(--gold-primary);box-shadow:0 0 60px rgba(212,160,60,0.2);text-align:center;position:relative;">
+            <button onclick="closeModal()"
+                style="position:absolute;top:15px;right:15px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);background:transparent;color:white;font-size:1.2rem;cursor:pointer;">✕</button>
+            <h3 id="modalTitle"
+                style="font-family:var(--font-display);font-size:1.5rem;margin-bottom:15px;color:var(--gold-light);">
+            </h3>
+            <p id="modalDescription" style="color:var(--gray-light);margin-bottom:20px;line-height:1.7;"></p>
+            <p id="modalPrice" style="font-size:1.8rem;font-weight:800;color:var(--gold-light);margin-bottom:25px;"></p>
+            <a id="modalOrderBtn" href="#" target="_blank" class="btn btn-whatsapp"
+                style="width:100%;justify-content:center;text-decoration:none;">
+                <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

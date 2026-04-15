@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <radialGradient id="capBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="100%" stop-color="#1a1a1a"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C845"/>
+      <stop offset="50%" stop-color="#D4A03C"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D32F2F"/>
+      <stop offset="100%" stop-color="#8B0000"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Bottle cap serrated edge -->
+  <circle cx="150" cy="150" r="148" fill="url(#redGrad)" stroke="#8B0000" stroke-width="2"/>
+  
+  <!-- Serrated edge pattern -->
+  <g transform="translate(150,150)">
+    <g id="tooth">
+      <rect x="-8" y="-148" width="16" height="20" rx="3" fill="#B71C1C"/>
+    </g>
+    <use href="#tooth" transform="rotate(15)"/>
+    <use href="#tooth" transform="rotate(30)"/>
+    <use href="#tooth" transform="rotate(45)"/>
+    <use href="#tooth" transform="rotate(60)"/>
+    <use href="#tooth" transform="rotate(75)"/>
+    <use href="#tooth" transform="rotate(90)"/>
+    <use href="#tooth" transform="rotate(105)"/>
+    <use href="#tooth" transform="rotate(120)"/>
+    <use href="#tooth" transform="rotate(135)"/>
+    <use href="#tooth" transform="rotate(150)"/>
+    <use href="#tooth" transform="rotate(165)"/>
+    <use href="#tooth" transform="rotate(180)"/>
+    <use href="#tooth" transform="rotate(195)"/>
+    <use href="#tooth" transform="rotate(210)"/>
+    <use href="#tooth" transform="rotate(225)"/>
+    <use href="#tooth" transform="rotate(240)"/>
+    <use href="#tooth" transform="rotate(255)"/>
+    <use href="#tooth" transform="rotate(270)"/>
+    <use href="#tooth" transform="rotate(285)"/>
+    <use href="#tooth" transform="rotate(300)"/>
+    <use href="#tooth" transform="rotate(315)"/>
+    <use href="#tooth" transform="rotate(330)"/>
+    <use href="#tooth" transform="rotate(345)"/>
+  </g>
+  
+  <!-- White ring -->
+  <circle cx="150" cy="150" r="125" fill="white" stroke="#ccc" stroke-width="1"/>
+  
+  <!-- Red inner ring -->
+  <circle cx="150" cy="150" r="118" fill="url(#redGrad)" stroke="#8B0000" stroke-width="2"/>
+  
+  <!-- Gold ring -->
+  <circle cx="150" cy="150" r="105" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+  
+  <!-- Dark center -->
+  <circle cx="150" cy="150" r="100" fill="url(#capBg)" stroke="url(#goldGrad)" stroke-width="3"/>
+  
+  <!-- Gold inner decorative ring -->
+  <circle cx="150" cy="150" r="90" fill="none" stroke="#D4A03C" stroke-width="1.5" stroke-dasharray="3,3"/>
+  
+  <!-- DISTRIBUIDORA text curved along top -->
+  <path id="topArc" d="M 60,150 A 90,90 0 0,1 240,150" fill="none"/>
+  <text font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D4A03C" letter-spacing="4">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">DISTRIBUIDORA</textPath>
+  </text>
+  
+  <!-- Beer mug icon -->
+  <g transform="translate(130,100) scale(0.6)">
+    <rect x="5" y="10" width="30" height="35" rx="3" fill="#D4A03C" stroke="#B8860B" stroke-width="1.5"/>
+    <rect x="35" y="18" width="10" height="20" rx="5" fill="none" stroke="#D4A03C" stroke-width="2"/>
+    <ellipse cx="20" cy="8" rx="17" ry="8" fill="white" opacity="0.9"/>
+    <circle cx="12" cy="6" r="4" fill="white" opacity="0.7"/>
+    <circle cx="25" cy="5" r="3" fill="white" opacity="0.6"/>
+  </g>
+  
+  <!-- Bottle icon -->
+  <g transform="translate(155,85) scale(0.5)">
+    <rect x="12" y="0" width="8" height="15" rx="2" fill="#228B22"/>
+    <rect x="8" y="15" width="16" height="8" rx="1" fill="#228B22"/>
+    <rect x="5" y="23" width="22" height="35" rx="3" fill="#228B22"/>
+    <rect x="10" y="30" width="12" height="8" rx="1" fill="#F5C845" opacity="0.6"/>
+  </g>
+  
+  <!-- Doña text -->
+  <text x="150" y="162" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="400" font-style="italic" fill="white">Doña</text>
+  
+  <!-- Delia text -->
+  <text x="150" y="195" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="40" font-weight="900" fill="white" letter-spacing="2">Delia</text>
+  
+  <!-- Stars -->
+  <g fill="#D4A03C">
+    <polygon points="120,210 122,216 128,216 123,220 125,226 120,222 115,226 117,220 112,216 118,216"/>
+    <polygon points="150,215 152,221 158,221 153,225 155,231 150,227 145,231 147,225 142,221 148,221"/>
+    <polygon points="180,210 182,216 188,216 183,220 185,226 180,222 175,226 177,220 172,216 178,216"/>
+  </g>
+  
+  <!-- Wheat decorations -->
+  <g transform="translate(75,175) rotate(-30)" fill="#D4A03C" opacity="0.7">
+    <ellipse cx="0" cy="0" rx="3" ry="8"/>
+    <ellipse cx="5" cy="-10" rx="3" ry="8"/>
+    <ellipse cx="-5" cy="-10" rx="3" ry="8"/>
+    <ellipse cx="0" cy="-20" rx="3" ry="8"/>
+    <line x1="0" y1="8" x2="0" y2="-25" stroke="#B8860B" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(225,175) rotate(30) scale(-1,1)" fill="#D4A03C" opacity="0.7">
+    <ellipse cx="0" cy="0" rx="3" ry="8"/>
+    <ellipse cx="5" cy="-10" rx="3" ry="8"/>
+    <ellipse cx="-5" cy="-10" rx="3" ry="8"/>
+    <ellipse cx="0" cy="-20" rx="3" ry="8"/>
+    <line x1="0" y1="8" x2="0" y2="-25" stroke="#B8860B" stroke-width="1.5"/>
+  </g>
+</svg>
